@@ -1,9 +1,18 @@
----
-layout: no-ads
-title: Glimmer &amp; Gloom Very Hard Solver
-permalink: /fr/glimmer-and-gloom/
-nojirachi: "true"
----
+<!doctype html>
+<html lang="en-AU">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glimmer &amp; Gloom Solver</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">
+  <link rel="stylesheet" href="./index.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha384-vtXRMe3mGCbOeY7l30aIg8H9p3GdeSe4IFlP6G8JMa7o7lXvnz3GFKzPxzJdPfGK" crossorigin="anonymous"></script>
+</head>
+
+<body class="text-light d-flex flex-column min-vh-100" style="background-color:#282C34;">
+<div class="container py-4" style="max-width: 700px;">
+
 <h1>Glimmer &amp; Gloom</h1>
 <hr />
 
@@ -1139,6 +1148,27 @@ nojirachi: "true"
   });
 </script>
 
-<link rel="stylesheet" href="./index.css" />
 
-{% include darkreader-check.html %}
+<script>
+  $("document").ready(function() {
+    setTimeout(() => {
+      const rootStyle = getComputedStyle(document.documentElement);
+      for (let i = 0; i < rootStyle.length; i++) {
+        const k = rootStyle[i];
+        if (k.startsWith("--darkreader")) {
+          alert("It looks like you're using the \"Dark Reader\" browser extension.\n\nAs this extension is known to interfere with the functionality of this page, disabling Dark Reader for this site is recommended.");
+          break;
+        }
+      }
+    }, 3000); // give darkreader time to apply
+  });
+  </script>
+
+</div>
+<footer class="footer mt-auto py-3 bg-dark text-center text-muted">
+  Unofficial fork of <a class="text-info text-decoration-none" href="https://legofigure11.github.io/fr/glimmer-and-gloom/">LegoFigure11's Glimmer &amp; Gloom solver</a>, licensed under <a class="text-info text-decoration-none" href="./LICENSE">GPL-3.0</a>.
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4" crossorigin="anonymous"></script>
+</body>
+
+</html>
