@@ -6,15 +6,40 @@ It works on any board size, for either side, using the fewest taps. The screensh
 browser and never uploaded. The page doesn't connect to Flight Rising, run anything on its site, or
 play for you. It is unofficial, and Flight Rising hasn't said whether tools like it are allowed.
 
-## Using it
+**Open it:** https://vexedpanda.github.io/glimmer-and-gloom/
 
-1. Take a screenshot with the whole board showing.
-2. Share it to **G&G Hints**, or open the page and choose the screenshot.
-3. Tap each marked tile in the game, and tap it here too to keep the hints in step. If you hit a
-   wrong tile in the game, tap the same one here and the hints will correct themselves.
+## Set up sharing on Android (once)
 
-To get **G&G Hints** in Android's Share menu, open the page in Chrome and install it from the ⋮ menu
-with **Add to Home screen**.
+1. Open the page above in **Chrome**.
+2. Tap **⋮** (top right), then **Add to Home screen**.
+3. Choose **Install**, not **Create shortcut**. Only the installed version shows up in the Share menu.
+4. Wait for **G&G Hints** to appear with your other apps. This can take a minute.
+
+## Share a screenshot (each round)
+
+1. In Chrome, start a round and scroll or zoom until the **whole board** is showing.
+2. Press **Power + Volume down** together to take a screenshot. On many Samsung phones you can also
+   swipe the side of your hand across the screen.
+3. A small preview appears for a few seconds. Tap its **Share** icon. If you miss it, open the
+   screenshot in your gallery or Photos app and tap **Share** there.
+4. Choose **G&G Hints**. The marked tiles are the ones to tap.
+5. Switch back to Chrome and tap a marked tile in the game, then tap it in G&G Hints too, so the
+   hints stay in step. If you hit a wrong tile in the game, tap the same one in G&G Hints and the
+   hints will correct themselves.
+
+Some things that make this quicker:
+
+- **Keep it at the top of the Share menu:** on many phones you can press and hold **G&G Hints** in
+  the Share menu and choose **Pin**.
+- **See both at once:** open Chrome and G&G Hints in split screen, from the recent apps view.
+
+**G&G Hints isn't in the Share menu?** Look under **More** at the end of the app list. If it's not
+there, remove it from your home screen and install it again from Chrome, making sure to choose
+**Install**.
+
+**Don't want to install it?** Open the page in any browser and tap **Choose a screenshot**.
+
+## If something looks wrong
 
 If a tile was misread, use **Fix board**. `manual.html` is the original solver, where you enter the
 bottom edges of a Hard or Very Hard board by hand.
