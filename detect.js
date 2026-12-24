@@ -17,6 +17,7 @@ const DARK = [
 const ANGLES = 12;
 const ROW = Math.sqrt(3) / 2; // Row spacing, as a fraction of tile width.
 const MATCH = 15; // Largest average colour difference that counts as a tile.
+const LOOKALIKE = 7; // How much worse than others of its colour a real tile can match.
 const CENTRE_MATCH = 35;
 const MIN_SIZE = 18; // Smallest tile width worth looking for, in pixels.
 const MIN_OUTLINE = 5; // Sides, out of 6, that must have a dark outline.
@@ -190,7 +191,7 @@ export function detectBoard(image) {
   const { grid } = best.fit;
   const rings = sampler(grid.size, image.width);
   const wobble = Math.max(1, Math.round(grid.size * 0.03));
-  const found = [];
+  let found = [];
   const rows = Math.ceil(image.height / (grid.size * ROW));
   const firstRow = -Math.ceil(grid.y / (grid.size * ROW));
   for (let r = firstRow; r <= firstRow + rows; r++) {
@@ -207,6 +208,14 @@ export function detectBoard(image) {
     }
   }
   if (found.length < MIN_TILES) return null;
+  // Real tiles of one colour all match about equally well. Any much worse than the
+  // rest are lookalikes, such as this page's own board in a split-screen screenshot.
+  const typical = (light) => {
+    const scores = found.filter((t) => t.light === light).map((t) => t.score);
+    return scores.sort((a, b) => a - b)[scores.length >> 1];
+  };
+  const limits = { true: typical(true) + LOOKALIKE, false: typical(false) + LOOKALIKE };
+  found = found.filter((t) => t.score <= limits[t.light]);
   return {
     tiles: found.map(({ q, r, light }) => ({ q, r, light })),
     size: grid.size,
