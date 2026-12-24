@@ -1,0 +1,9 @@
+{
+  "name": "glimmer-and-gloom",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "test": "node --test"
+  }
+}
