@@ -57,6 +57,8 @@ there, remove it from your home screen and install it again from Chrome, making 
 
 ## If something looks wrong
 
+**Help** on the board screen goes back to the instructions. Your board is kept, so you can return to it.
+
 If a tile was misread, use **Fix board**. `manual.html` is the original solver, where you enter the
 bottom edges of a Hard or Very Hard board by hand.
 
