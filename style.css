@@ -1,0 +1,145 @@
+:root {
+  color-scheme: dark;
+  --light: #f3c46b;
+  --dark: #7a5a9c;
+  --mark: #ff2e63;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  background: #211a2b;
+  color: #f4eefb;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+a {
+  color: #d3b5ff;
+}
+
+button {
+  min-height: 48px;
+  padding: 0 12px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: #3b3049;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  touch-action: manipulation;
+}
+
+button[aria-pressed="true"] {
+  border-color: #fff;
+}
+
+.primary {
+  background: #d3b5ff;
+  color: #211a2b;
+}
+
+.small {
+  color: #c4b8d2;
+  font-size: 14px;
+}
+
+#start {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+#start h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+#start h2 {
+  margin: 24px 0 0;
+  font-size: 1.1rem;
+}
+
+#start .primary {
+  width: 100%;
+}
+
+#start-message {
+  min-height: 1.5em;
+  color: #ffc2d0;
+}
+
+/* Fills whatever space there is, so it also works in split screen. */
+#game {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  padding: 4px 8px 8px;
+}
+
+#status {
+  margin: 0;
+  text-align: center;
+}
+
+#board {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bar {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.bar button {
+  flex: 1;
+  max-width: 10rem;
+  padding: 0 4px;
+  font-size: 15px;
+}
+
+.tile {
+  cursor: pointer;
+}
+
+.tile polygon {
+  stroke: #120d18;
+  stroke-width: 0.05;
+}
+
+.light polygon {
+  fill: var(--light);
+}
+
+.dark polygon {
+  fill: var(--dark);
+}
+
+.playing .tile:not(.hint) polygon {
+  opacity: 0.4;
+}
+
+.hint circle {
+  fill: var(--mark);
+  stroke: #fff;
+  stroke-width: 0.07;
+}
+
+.gap polygon {
+  fill: transparent;
+  stroke: #8d7da0;
+  stroke-dasharray: 0.08;
+}
