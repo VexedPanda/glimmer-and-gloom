@@ -11,8 +11,9 @@ play for you. It is unofficial, and Flight Rising hasn't said whether tools like
 ## Set up sharing on Android (once)
 
 1. Open the page above in **Chrome**.
-2. Tap **⋮** (top right), then **Add to Home screen**.
-3. Choose **Install**, not **Create shortcut**. Only the installed version shows up in the Share menu.
+2. Tap **⋮** (top right), then **Install and add shortcut**. Some versions of Chrome call this
+   **Add to Home screen**.
+3. Choose **Install**. A plain shortcut won't show up in the Share menu.
 4. Wait for **G&G Hints** to appear with your other apps. This can take a minute.
 
 ## Share a screenshot (each round)
