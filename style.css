@@ -66,8 +66,17 @@ button[aria-pressed="true"] {
   font-size: 1.1rem;
 }
 
-#start .primary {
+#start button {
   width: 100%;
+}
+
+#back {
+  margin-top: 8px;
+}
+
+#start ol {
+  margin: 8px 0;
+  padding-left: 1.4rem;
 }
 
 #start-message {
@@ -83,9 +92,15 @@ button[aria-pressed="true"] {
   padding: 4px 8px 8px;
 }
 
+.top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 #status {
+  flex: 1;
   margin: 0;
-  text-align: center;
 }
 
 #board {

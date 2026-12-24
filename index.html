@@ -15,11 +15,21 @@
       <h1>Glimmer &amp; Gloom Hints</h1>
       <p>Take a screenshot of your game, and this page shows which tiles to tap.</p>
       <button class="primary" data-pick>Choose a screenshot</button>
+      <button id="back" hidden>Back to your board</button>
       <p id="start-message" role="status"></p>
+      <h2>Each round</h2>
+      <ol>
+        <li>Take a screenshot with the whole board showing, and open it here.</li>
+        <li>Pick the side you want to win. The number is how many taps it needs.</li>
+        <li>Tap each marked tile in the game, then here, to keep the hints in step.</li>
+        <li>Hit a wrong tile in the game? Tap the same one here and the hints correct themselves.</li>
+      </ol>
       <h2>Quicker on Android</h2>
       <p>
         In Chrome, open the ⋮ menu and choose <b>Install and add shortcut</b>, then
         <b>Install</b>. After that you can share a screenshot straight to <b>G&amp;G Hints</b>.
+        <a href="https://github.com/VexedPanda/glimmer-and-gloom#readme">Full instructions</a>,
+        including split screen.
       </p>
       <p class="small">
         Screenshots are read on your phone and never uploaded. No screenshot?
@@ -32,7 +42,10 @@
     </main>
 
     <main id="game" hidden>
-      <p id="status" role="status"></p>
+      <div class="top">
+        <p id="status" role="status"></p>
+        <button id="help">Help</button>
+      </div>
       <svg id="board" aria-label="Game board"></svg>
       <div class="bar">
         <button data-winner="light" aria-pressed="false">Light <span></span></button>

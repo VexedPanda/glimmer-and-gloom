@@ -98,6 +98,7 @@ function showStart(message = "") {
   $("#start").hidden = false;
   $("#game").hidden = true;
   $("#start-message").textContent = message;
+  $("#back").hidden = !tiles;
 }
 
 function svg(name, attributes) {
@@ -220,6 +221,14 @@ for (const button of document.querySelectorAll("[data-winner]"))
     save();
     render();
   });
+
+$("#help").addEventListener("click", () => {
+  fixing = false;
+  showStart();
+  scrollTo(0, 0);
+});
+
+$("#back").addEventListener("click", render);
 
 $("#fix").addEventListener("click", () => {
   fixing = !fixing;
