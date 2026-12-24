@@ -32,7 +32,22 @@ Some things that make this quicker:
 
 - **Keep it at the top of the Share menu:** on many phones you can press and hold **G&G Hints** in
   the Share menu and choose **Pin**.
-- **See both at once:** open Chrome and G&G Hints in split screen, from the recent apps view.
+- **See both at once:** use split screen, below.
+
+### Game and hints one above the other
+
+These steps are for Samsung phones. Other Android phones have similar options, with different names.
+
+1. Open the game in Chrome, and open G&G Hints.
+2. Open the recent apps view, tap the **Chrome icon** above its preview, and choose the split screen
+   option. Then pick **G&G Hints** for the other half.
+3. Drag the bar between them to give the game more room. Hold the phone upright to keep them stacked.
+4. To open both together next time, tap the **bar between them**, then the **star** or **App pair**
+   icon, and add it to your **Home screen**.
+
+For each new round, take a screenshot, then tap **New** in G&G Hints and pick the newest picture.
+That keeps both apps in place, which sharing might not. It's fine for the screenshot to show both
+apps, as long as the whole game board is visible.
 
 **G&G Hints isn't in the Share menu?** Look under **More** at the end of the app list. If it's not
 there, remove it from your home screen and install it again from Chrome, making sure to choose
